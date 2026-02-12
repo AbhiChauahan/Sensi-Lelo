@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sensi Lelo - Free Fire Sensitivity Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>SENSI LELO</h1>
+    <h2>Perfect Free Fire Sensitivity for Your Device</h2>
+
+    <div class="card">
+        <label>Platform</label>
+        <select id="platform">
+            <option>Android</option>
+            <option>iOS</option>
+        </select>
+
+        <label>Device Brand</label>
+        <input type="text" id="brand" placeholder="e.g. Samsung, iPhone">
+
+        <label>Device Model</label>
+        <input type="text" id="model" placeholder="e.g. S21, iPhone 13">
+
+        <label>DPI (Smallest Width)</label>
+        <input type="number" id="dpi" placeholder="e.g. 411">
+
+        <button onclick="generate()">Generate Sensitivity</button>
+    </div>
+
+    <div id="result" class="result hidden">
+        <h3>Your Sensitivity</h3>
+        <p>General: <span id="g"></span></p>
+        <p>Red Dot: <span id="r"></span></p>
+        <p>2x Scope: <span id="x2"></span></p>
+        <p>4x Scope: <span id="x4"></span></p>
+        <p>Sniper Scope: <span id="s"></span></p>
+        <p>Free Look: <span id="f"></span></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
